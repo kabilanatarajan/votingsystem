@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Voting Form</title>
+</head>
+<body>
+
+<center>
+  <h1>ONLINE VOTING SYSTEM</h1>
+  <hr>
+
+  <form action="vote.php" method="POST">
+
+
+    <label>Voter Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Voter ID:</label><br>
+    <input type="text" name="voterid" required><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age" min="18" max="99" required><br><br>
+
+    <label>Gender:</label><br>
+    <select name="gender">
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select><br><br>
+
+    <label>Location / District:</label><br>
+    <input type="text" name="location" required><br><br>
+
+    <label>Select Your Candidate:</label><br>
+    <input type="radio" name="candidate" value="Candidate A" required> Candidate A<br>
+    <input type="radio" name="candidate" value="Candidate B"> Candidate B<br>
+    <input type="radio" name="candidate" value="Candidate C"> Candidate C<br><br>
+
+    <label>Why did you choose this candidate? (optional):</label><br>
+    <textarea rows="3" cols="25"></textarea><br><br>
+
+    <input type="checkbox" required> I confirm that the details provided are true<br><br>
+
+    <input type="submit" value="Submit Vote">
+    <input type="reset" value="Reset">
+
+  </form>
+
+  <hr>
+  <p><b>Note:</b> Make sure your information is correct before submitting. Fake information may cancel your vote.</p>
+
+</center>
+
+</body>
+</html>
